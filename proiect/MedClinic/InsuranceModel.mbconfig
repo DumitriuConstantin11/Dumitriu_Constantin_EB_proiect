@@ -1,0 +1,371 @@
+﻿{
+  "Scenario": "Regression",
+  "DataSource": {
+    "Version": 3,
+    "EscapeCharacter": "\"",
+    "ReadMultiLines": false,
+    "KeepDiacritics": false,
+    "KeepPunctuations": false,
+    "AllowQuoting": false,
+    "Type": "TabularFile",
+    "FilePath": "D:\\Titi scoala\\master\\medii avansate\\insurance.csv",
+    "Delimiter": ",",
+    "DecimalMarker": ".",
+    "HasHeader": true,
+    "ColumnProperties": [
+      {
+        "ColumnName": "age",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "sex",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "bmi",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "children",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "smoker",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "Boolean",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "region",
+        "ColumnPurpose": "Feature",
+        "ColumnDataFormat": "String",
+        "IsCategorical": true,
+        "Type": "Column",
+        "Version": 5
+      },
+      {
+        "ColumnName": "charges",
+        "ColumnPurpose": "Label",
+        "ColumnDataFormat": "Single",
+        "IsCategorical": false,
+        "Type": "Column",
+        "Version": 5
+      }
+    ]
+  },
+  "Environment": {
+    "Type": "LocalCPU",
+    "Version": 1
+  },
+  "RunHistory": {
+    "Version": 3,
+    "Type": "Result",
+    "Trials": [
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastForestRegression",
+        "Score": 0.8610290825592003,
+        "RuntimeInSeconds": 0.968,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e4",
+          "e0": {
+            "OutputColumnNames": [
+              "sex",
+              "smoker",
+              "region"
+            ],
+            "InputColumnNames": [
+              "sex",
+              "smoker",
+              "region"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "age",
+              "bmi",
+              "children"
+            ],
+            "InputColumnNames": [
+              "age",
+              "bmi",
+              "children"
+            ]
+          },
+          "e2": {
+            "InputColumnNames": [
+              "sex",
+              "smoker",
+              "region",
+              "age",
+              "bmi",
+              "children"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e4": {
+            "NumberOfTrees": 341,
+            "NumberOfLeaves": 26,
+            "FeatureFraction": 1.0,
+            "LabelColumnName": "charges",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastForestRegression",
+        "Score": 0.86098813440744526,
+        "RuntimeInSeconds": 76.089,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e4",
+          "e0": {
+            "OutputColumnNames": [
+              "sex",
+              "smoker",
+              "region"
+            ],
+            "InputColumnNames": [
+              "sex",
+              "smoker",
+              "region"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "age",
+              "bmi",
+              "children"
+            ],
+            "InputColumnNames": [
+              "age",
+              "bmi",
+              "children"
+            ]
+          },
+          "e2": {
+            "InputColumnNames": [
+              "sex",
+              "smoker",
+              "region",
+              "age",
+              "bmi",
+              "children"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e4": {
+            "NumberOfTrees": 32767,
+            "NumberOfLeaves": 33,
+            "FeatureFraction": 1.0,
+            "LabelColumnName": "charges",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastForestRegression",
+        "Score": 0.860553119622643,
+        "RuntimeInSeconds": 0.373,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e4",
+          "e0": {
+            "OutputColumnNames": [
+              "sex",
+              "smoker",
+              "region"
+            ],
+            "InputColumnNames": [
+              "sex",
+              "smoker",
+              "region"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "age",
+              "bmi",
+              "children"
+            ],
+            "InputColumnNames": [
+              "age",
+              "bmi",
+              "children"
+            ]
+          },
+          "e2": {
+            "InputColumnNames": [
+              "sex",
+              "smoker",
+              "region",
+              "age",
+              "bmi",
+              "children"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e4": {
+            "NumberOfTrees": 44,
+            "NumberOfLeaves": 6,
+            "FeatureFraction": 1.0,
+            "LabelColumnName": "charges",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastForestRegression",
+        "Score": 0.85846263536352352,
+        "RuntimeInSeconds": 0.276,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e4",
+          "e0": {
+            "OutputColumnNames": [
+              "sex",
+              "smoker",
+              "region"
+            ],
+            "InputColumnNames": [
+              "sex",
+              "smoker",
+              "region"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "age",
+              "bmi",
+              "children"
+            ],
+            "InputColumnNames": [
+              "age",
+              "bmi",
+              "children"
+            ]
+          },
+          "e2": {
+            "InputColumnNames": [
+              "sex",
+              "smoker",
+              "region",
+              "age",
+              "bmi",
+              "children"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e4": {
+            "NumberOfTrees": 9,
+            "NumberOfLeaves": 4,
+            "FeatureFraction": 1.0,
+            "LabelColumnName": "charges",
+            "FeatureColumnName": "Features"
+          }
+        }
+      },
+      {
+        "Version": 1,
+        "Type": "Trial",
+        "TrainerName": "FastForestRegression",
+        "Score": 0.85758332729951869,
+        "RuntimeInSeconds": 0.279,
+        "Parameter": {
+          "_SCHEMA_": "e0 * e1 * e2 * e4",
+          "e0": {
+            "OutputColumnNames": [
+              "sex",
+              "smoker",
+              "region"
+            ],
+            "InputColumnNames": [
+              "sex",
+              "smoker",
+              "region"
+            ]
+          },
+          "e1": {
+            "OutputColumnNames": [
+              "age",
+              "bmi",
+              "children"
+            ],
+            "InputColumnNames": [
+              "age",
+              "bmi",
+              "children"
+            ]
+          },
+          "e2": {
+            "InputColumnNames": [
+              "sex",
+              "smoker",
+              "region",
+              "age",
+              "bmi",
+              "children"
+            ],
+            "OutputColumnName": "Features"
+          },
+          "e4": {
+            "NumberOfTrees": 7,
+            "NumberOfLeaves": 4,
+            "FeatureFraction": 1.0,
+            "LabelColumnName": "charges",
+            "FeatureColumnName": "Features"
+          }
+        }
+      }
+    ],
+    "Estimators": {
+      "e0": "OneHotEncoding",
+      "e1": "ReplaceMissingValues",
+      "e2": "Concatenate",
+      "e3": "FastTreeRegression",
+      "e4": "FastForestRegression",
+      "e5": "LightGbmRegression",
+      "e6": "LbfgsPoissonRegressionRegression",
+      "e7": "SdcaRegression"
+    },
+    "Schema": "e0 * e1 * e2 * (e3 + e4 + e5 + e6 + e7)",
+    "MetricName": "RSquared",
+    "ModelFilePath": "D:\\Titi scoala\\master\\medii avansate\\proiect\\MedClinic\\InsuranceModel.mlnet"
+  },
+  "Type": "TrainingConfig",
+  "Version": 5,
+  "TrainingOption": {
+    "Version": 2,
+    "Subsampling": false,
+    "Type": "RegressionTrainingOption",
+    "TrainingTime": 120,
+    "LabelColumn": "charges",
+    "ValidationOption": {
+      "Version": 0,
+      "Type": "CrossValidationValidationOption",
+      "NumberOfFolds": 5
+    }
+  }
+}

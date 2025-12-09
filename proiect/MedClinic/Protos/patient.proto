@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option csharp_namespace = "MedClinic_gRPCService";
+
+package patient;
+
+service PatientService {
+	rpc GetAll (Empty) returns (PatientList) {}
+	rpc Get (PatientId) returns (PatientModel) {}
+	rpc Insert (PatientModel) returns (Empty) {}
+	rpc Update (PatientModel) returns (PatientModel) {}
+	rpc Delete (PatientId) returns (Empty) {}
+}
+message Empty {}
+message PatientModel {
+	int32 id = 1;
+	string name = 2;
+	string email = 3;
+	int32 age = 4;
+}
+message PatientList {
+	repeated PatientModel item = 1;
+}
+message PatientId {
+	int32 id = 1;
+}

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../MedClinic_gRPCService/MedClinic_gRPCService.csproj" />
+  <Project Path="../MedClinic_WebApi/MedClinic_WebApi.csproj" />
+  <Project Path="MedClinic.csproj" />
+</Solution>

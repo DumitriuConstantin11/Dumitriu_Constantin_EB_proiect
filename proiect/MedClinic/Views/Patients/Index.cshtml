@@ -1,0 +1,35 @@
+﻿@model MedClinic_gRPCService.PatientList
+
+@{
+    ViewData["Title"] = "Patients List";
+}
+
+<h1>Patients (via gRPC)</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New Patient</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Age</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Item)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Email</td>
+                <td>@item.Age</td>
+                <td>
+                    <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

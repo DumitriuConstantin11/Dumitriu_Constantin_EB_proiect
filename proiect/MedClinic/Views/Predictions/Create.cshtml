@@ -1,0 +1,65 @@
+﻿@model MedClinic.Models.InsuranceModelInput
+
+@{
+    ViewData["Title"] = "Estimate Cost";
+}
+
+<h2>Medical Insurance Cost Predictor</h2>
+<hr />
+
+@if (ViewBag.Result != null)
+{
+    <div class="alert alert-success">
+        <h4>Estimated Cost: $@ViewBag.Result</h4>
+        <p>@ViewBag.Message</p>
+    </div>
+}
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create">
+            <div class="form-group mb-2">
+                <label>Age</label>
+                <input asp-for="Age" class="form-control" type="number" />
+            </div>
+
+            <div class="form-group mb-2">
+                <label>BMI</label>
+                <input asp-for="Bmi" class="form-control" type="number" step="0.1" />
+            </div>
+
+            <div class="form-group mb-2">
+                <label>Children</label>
+                <input asp-for="Children" class="form-control" type="number" />
+            </div>
+
+            <div class="form-group mb-2">
+                <label>Sex</label>
+                <select asp-for="Sex" class="form-control">
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+            </div>
+
+            <div class="form-group mb-2">
+                <label>Smoker</label>
+                <select asp-for="Smoker" class="form-control">
+                    <option value=true>Yes</option>
+                    <option value=false>No</option>
+                </select>
+            </div>
+
+            <div class="form-group mb-2">
+                <label>Region</label>
+                <select asp-for="Region" class="form-control">
+                    <option value="southwest">Southwest</option>
+                    <option value="southeast">Southeast</option>
+                    <option value="northwest">Northwest</option>
+                    <option value="northeast">Northeast</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary mt-3">Predict Cost</button>
+        </form>
+    </div>
+</div>
